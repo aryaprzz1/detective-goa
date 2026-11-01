@@ -95,12 +95,12 @@ export default function Home() {
               {
                 name: "Pradeep Saini",
                 role: "Founder & Chief Investigator",
-                bio: "Former police officer with 13+ years of investigative experience. Specializes in complex fraud cases and high-profile investigations.",
+                bio: "Expert in corporate investigations, background checks, and risk assessment with 15 years of experience.",
               },
               {
                 name: "Dilip Chauhan",
                 role: "Head of Surveillance Operations",
-                bio: "Former military intelligence officer specializing in covert surveillance and counter-surveillance techniques.",
+                bio: "An experienced private investigator with extensive expertise in surveillance, background verification, and confidential investigations. Dedicated to delivering accurate findings through professional methods, attention to detail, and strict confidentiality.",
               },
             ].map((member, index) => (
               <div

@@ -112,13 +112,13 @@ export default function AboutUs() {
               {
                 name: "Dilip Chauhan",
                 role: "Founder & Head of Surveillance Operations",
-                bio: "Founder with expertise in surveillance operations and tactical investigations. Specialized training in covert surveillance and counter-surveillance techniques. Expert in advanced surveillance technology and operational management.",
+                bio: "Expert in corporate investigations, background checks, and risk assessment with 15 years of experience.",
                 expertise: ["Surveillance Operations", "Tactical Operations", "Counter-Surveillance"],
               },
               {
                 name: "Pradeep Saini",
                 role: "Founder & Chief Investigator",
-                bio: "Former police officer with 13+ years of investigative experience. Specializes in complex fraud cases, high-profile investigations, and corporate security. Known for innovative investigation techniques and successful case resolutions.",
+                bio: "An experienced private investigator with extensive expertise in surveillance, background verification, and confidential investigations. Dedicated to delivering accurate findings through professional methods, attention to detail, and strict confidentiality.",
                 expertise: ["Fraud Investigation", "Corporate Cases", "High-Profile Investigations"],
               },
             ].map((member, index) => (
